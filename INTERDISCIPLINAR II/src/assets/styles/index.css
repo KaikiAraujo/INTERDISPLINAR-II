@@ -1,0 +1,291 @@
+@import '../styles/reset.css';
+@import '../styles/navbar.css';
+@import '../styles/section.css';
+@import '../styles/footer.css';
+    
+:root {
+    --white: #FFFFFF;
+    --black: #000000;
+    --secondory--color: #2b2929;
+    --primary--color: #0F0F3D;
+    --cian-color: #00c3ff;
+    --golden-color: #f8be00;
+}
+
+
+
+body {
+    overflow-X: hidden;
+}
+
+/* PRIMEIRA SECTION */
+
+.tittle-primary {
+    margin-top: 20%;
+}
+
+
+.primary-section p {
+    color: var(--black);
+    margin-top: 5%;
+}
+
+.primary-section span {
+    color: var(--golden-color);
+}
+
+.primary-content {
+    align-items: end;
+    display: flex;
+}
+
+/* IMAGEM */
+
+.primary-section section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 5%;
+    flex-wrap: wrap;
+    /* faz quebrar em telas menores */
+}
+
+.text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.primary-section .tittle-primary {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.primary-section p {
+    color: var(--black);
+    line-height: 1.6;
+}
+
+.img-primary {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin-top: 5%;
+}
+
+.img-primary img {
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 8px;
+}
+
+/* Botão "Venda seu veículo" */
+.revenda {
+    margin-top: 20px;
+    padding: 30px;
+    background-color: var(--black);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.revenda a {
+    color: var(--white);
+}
+
+.revenda:hover {
+    background-color: var(--golden-color);
+    color: var(--black);
+    transform: scale(1.05);
+}
+
+
+/* SECTION AVALIAÇÕES */
+
+.avaliacoes {
+    padding: 90px 20px;
+    color: var(--white);
+    text-align: center;
+    margin-bottom: 5%;
+    border-radius:50px;
+    color: var(--black);
+}
+
+
+.titulo-avaliacoes {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--black);
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+}
+
+
+.titulo-avaliacoes::after {
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: var(--black);
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+
+.perfis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    justify-content: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    cursor: pointer;
+
+    
+}
+
+
+.container-perfil { 
+    border-radius: 15px;
+    padding: 25px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center; 
+    
+}
+
+.container-perfil:hover {
+    transform: translateY(-5px);
+    
+}
+
+
+.container-perfil img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent);
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+    color: var(--black);    
+}
+
+.container-perfil:hover img {
+    transform: scale(1.05);
+    
+}
+
+
+.container-perfil h6 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 8px;
+    
+}
+
+
+.container-perfil p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: var(--black); 
+}
+
+
+
+/* SECTION EMAIL */
+
+/* SECTION FEEDBACK */
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 420px;
+  margin: 20px auto 80px auto; /* aproxima da seção de avaliações */
+  padding: 25px 20px; /* mais preenchimento interno */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* leve sombra */
+  background-color: transparent; /* mantém sem fundo */
+}
+
+.feedback-form label {
+  font-weight: bold;
+  color: #333;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.feedback-form textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.Email-button {
+  background-color: #000000;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.Email-button:hover {
+  background-color: var(--golden-color);
+  color: var(--black);
+  transform: scale(1.03);
+}
+
+.feedback{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    color: #3f97db;
+}
+
+@media (max-width: 768px) {
+    .titulo-avaliacoes {
+        font-size: 1.6rem;
+    }
+
+    .perfis {
+        gap: 20px;
+    }
+
+    .container-perfil {
+        padding: 20px;
+    }
+
+    .container-perfil img {
+        width: 75px;
+        height: 75px;
+    }
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 15px;
+    color: #FFFFFF;
+}
+
+

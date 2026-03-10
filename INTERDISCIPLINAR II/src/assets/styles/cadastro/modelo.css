@@ -1,0 +1,121 @@
+@import '../reset.css';
+@import '../navbar.css';
+@import '../footer.css';
+@import '../section.css';
+@import '../font.css';
+
+
+
+
+:root{
+    --white: #FFFFFF;
+    --black: #000000;
+    --secondory--color: #2b2929;
+    --primary--color: #0F0F3D;
+    --cian-color: #00c3ff;
+    --golden-color: #f8be00;
+}
+
+
+
+
+    form {
+      background: #fff; 
+      border-radius: 8px;
+      max-width: 800px;
+      width: 1000px;
+      height: 600px;
+      margin: 0 auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      display: flex;
+      margin-top: 15%;
+      margin-bottom: 10%;
+
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 10%;
+      margin-top: 10%;
+    }
+
+
+    .form-linha {
+      display: flex;
+      gap: 100px;
+      flex-wrap: wrap;
+    }
+
+    .form-grupo {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 20px;
+      width: 300px;
+    }
+
+    label {
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input, textarea, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 100%;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      background: var(--black);
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      display: block;
+      margin: 0 auto;
+      width: 30%;
+      margin-top: 10%;
+    }
+
+    button:hover {
+      background: var(--golden-color);
+      transition: ease 0.5s;
+      color: var(--black);
+    }
+
+    /* CADASTRO DE MODELO */
+
+    .Fabricantes {
+      margin-bottom: 10%;
+      margin-top: 10%;
+      text-align: center;   
+      
+    }
+
+    .Fabricantes section{
+      margin-bottom: 10%;
+      margin-top: 10%;
+      text-align: center;
+    }
+
+    /* CADASTRO DE CORES */
+    
+    .Cores {
+      margin-bottom: 10%;
+      margin-top: 10%;
+      text-align: center;
+    }
+
+    /* ACESSÓRIOS */
+
+    .Acessorios {
+      margin-bottom: 10%;
+      margin-top: 10%;
+      text-align: center;
+    }
+    

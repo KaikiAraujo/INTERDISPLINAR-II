@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../styles/cadastro/acessorios.css">
+  <title>Cadastro de Acessórios</title>
+</head>
+
+<body>
+
+  <header>
+    <section>
+      <nav>
+        <ul>
+          <li><a href="../../pages/index/index.html">Home</a></li>
+          <div class="navbar">
+            <div class="dropdown">
+              <button class="dropbtn">Cadastros
+                <i class="fa fa-caret-down"></i>
+              </button>
+              <div class="dropdown-content">
+                <a href="../../pages/cadastro/modelo.html">Modelo</a>
+                <a href="../../pages/cadastro/fabricantes.html">Fabricantes</a>
+                <a href="../../pages/cadastro/cores.html">Cores</a>
+                <a href="../../pages/cadastro/edeex.php">Edição</a>
+
+              </div>
+            </div>
+          </div>
+          <li><a href="../../pages/cadastro/veiculo.php">Veiculos</a></li>
+          <li><a href="../../pages/cadastro/listagem.php">Listagem</a></li>
+
+        </ul>
+      </nav>
+
+    </section>
+  </header>
+
+  <main>
+    <form action="../../backend/acessorios.php" method="post">
+      <section>
+        <h2 class="titulo-acessorios">Cadastro de Acessórios</h2>
+
+        <div class="form-linha">
+          <div class="form-grupo">
+            <label for="nomeAcessorio">Nome do Acessório:</label>
+            <input type="text" id="nomeAcessorio" name="nomeAcessorio" required>
+          </div>
+
+
+          <div class="form-linha">
+            <div class="form-grupo">
+              <label for="valorAcessorio">Valor do Acessório:</label>
+              <input type="number" id="valorAcessorio" name="valorAcessorio" step="0.01" required>
+            </div>
+          </div>
+
+          <button type="submit">Enviar</button>
+      </section>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>Premium<span>Car</span></h3>
+        <p>Construindo soluções digitais que transformam ideias em realidade.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Links úteis</h4>
+        <ul>
+          <li><a href="../../pages/index/index.html">Início</a></li>
+          <li><a href="../../pages/cadastro/cadastro.html">Cadastro</a></li>
+          <li><a href="../../pages/cadastro/veiculo.php">Veiculos</a></li>
+          <li><a href="../../pages/listagem/lisatagem.html">Veiculos</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Minha Empresa. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
